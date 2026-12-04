@@ -4,6 +4,7 @@
 
 <p>
   <a href="https://arxiv.org/abs/2611.32918"><img src="docs/assets/badge-arxiv.png" width="156" height="32" alt="Read the paper on arXiv (2611.32918)"></a>
+  <a href="https://huggingface.co/papers/2611.32918"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HF%20Paper-2611.32918-ffbd21?style=flat-square" height="32" alt="Discuss on Hugging Face Papers (2611.32918)"></a>
   <a href="https://xiaofengshi.github.io/InstructReplay/"><img src="docs/assets/badge-project.png" width="124" height="32" alt="Project page"></a>
   <a href="https://xiaofengshi.github.io/InstructReplay/try/"><img src="docs/assets/badge-demo.png" width="132" height="32" alt="Metrics demo"></a>
 </p>
@@ -87,7 +88,7 @@ On macOS, use `shasum -a 256 --check instructreplay-v0.1.1.zip.sha256` for the c
 
 ## Citation and license
 
-Xiaofeng Shi, Qian Kou, and Hua Zhou, Beijing Academy of Artificial Intelligence (BAAI). *InstructReplay: Replaying Assistant Turns to Preserve General Behavior During Factual Fine-Tuning*. 2026. [arXiv:2611.32918](https://arxiv.org/abs/2611.32918) · [Citation metadata](CITATION.cff)
+[Xiaofeng Shi](https://xiaofengshi.com/), Qian Kou, and Hua Zhou, Beijing Academy of Artificial Intelligence (BAAI). *InstructReplay: Replaying Assistant Turns to Preserve General Behavior During Factual Fine-Tuning*. 2026. [arXiv:2611.32918](https://arxiv.org/abs/2611.32918) · [HF Paper](https://huggingface.co/papers/2611.32918) · [Citation metadata](CITATION.cff)
 
 ```bibtex
 @misc{shi2026instructreplay,
@@ -101,4 +102,4 @@ Xiaofeng Shi, Qian Kou, and Hua Zhou, Beijing Academy of Artificial Intelligence
 }
 ```
 
-[Apache License 2.0](LICENSE) · [Attribution notices](NOTICE) · [Project homepage](https://xiaofengshi.github.io/InstructReplay/)
+[Apache License 2.0](LICENSE) · [Attribution notices](NOTICE) · [Project homepage](https://xiaofengshi.github.io/InstructReplay/) · [Author homepage](https://xiaofengshi.com/) · [More research](https://xiaofengshi.com/research/#work-instructreplay) · [Hugging Face](https://huggingface.co/XiaofengAlg)

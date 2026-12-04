@@ -17,3 +17,16 @@ for (const button of buttons) {
   });
 }
 filter.hidden = false;
+
+for (const copyButton of document.querySelectorAll("[data-copy-bibtex]")) {
+  copyButton.addEventListener("click", async () => {
+    const target = document.getElementById(copyButton.dataset.copyBibtex);
+    if (!target || !navigator.clipboard) return;
+    await navigator.clipboard.writeText(target.textContent);
+    const previous = copyButton.textContent;
+    copyButton.textContent = "Copied";
+    window.setTimeout(() => {
+      copyButton.textContent = previous;
+    }, 1800);
+  });
+}

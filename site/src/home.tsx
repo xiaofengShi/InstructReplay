@@ -9,6 +9,19 @@ const github = "https://github.com/xiaofengShi/InstructReplay";
 const project = "https://xiaofengshi.github.io/InstructReplay/";
 const paperId = "2611.32918";
 const paperUrl = `https://arxiv.org/abs/${paperId}`;
+const hfPaperUrl = `https://huggingface.co/papers/${paperId}`;
+const authorHome = "https://xiaofengshi.com/";
+const authorResearch = "https://xiaofengshi.com/research/#work-instructreplay";
+const hfProfile = "https://huggingface.co/XiaofengAlg";
+const bibtex = `@misc{shi2026instructreplay,
+  title         = {{InstructReplay: Replaying Assistant Turns to Preserve General Behavior During Factual Fine-Tuning}},
+  author        = {Shi, Xiaofeng and Kou, Qian and Zhou, Hua},
+  year          = {2026},
+  eprint        = {2611.32918},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2611.32918}
+}`;
 const title = "InstructReplay · Factual fine-tuning with assistant-turn replay";
 const description = "Keep general assistant behavior during factual fine-tuning. Compare six InstructReplay experiments, try the evaluation math, and get a versioned Python implementation.";
 const socialDescription = "Across six settings, mean general forgetting fell from 28.07 to 2.44 percentage points while factual acquisition stayed comparable.";
@@ -45,6 +58,9 @@ function SiteHeader() {
           <a href="#results">Results</a>
           <a href="#method">Method</a>
           <a href="#reproduce">Reproduce</a>
+          <a href="#citation">Cite</a>
+          <a href={hfPaperUrl} rel="noopener">HF Paper ↗</a>
+          <a href={authorResearch} rel="noopener">Xiaofeng Shi ↗</a>
         </nav>
         <ButtonLink className="github-button" href={github} variant="secondary" size="small" leadingIcon={RiGithubFill}>GitHub</ButtonLink>
       </div>
@@ -66,7 +82,7 @@ function Hero() {
               <ButtonLink href="#results" variant="secondary" trailingIcon={RiArrowDownLine}>Explore the results</ButtonLink>
               <ButtonLink href="try/" variant="secondary" leadingIcon={RiBarChartLine}>Try the metrics</ButtonLink>
             </div>
-            <p className="byline">Xiaofeng Shi, Qian Kou, and Hua Zhou<span>Beijing Academy of Artificial Intelligence (BAAI)</span></p>
+            <p className="byline"><a className="inline-link" href={authorHome} rel="noopener">Xiaofeng Shi</a>, Qian Kou, and Hua Zhou<span>Beijing Academy of Artificial Intelligence (BAAI)</span></p>
           </div>
           <figure className="scoreboard" aria-labelledby="scoreboard-title">
             <div className="panel-header">
@@ -285,10 +301,21 @@ export function render(styles: string, csv: string) {
         <footer id="citation">
           <div className="wrap">
             <h2>Citation</h2>
-            <p>Xiaofeng Shi, Qian Kou, and Hua Zhou. <cite>InstructReplay: Replaying Assistant Turns to Preserve General Behavior During Factual Fine-Tuning.</cite> 2026.</p>
+            <p><a className="inline-link" href={authorHome} rel="noopener">Xiaofeng Shi</a>, Qian Kou, and Hua Zhou. <cite>InstructReplay: Replaying Assistant Turns to Preserve General Behavior During Factual Fine-Tuning.</cite> 2026.</p>
+            <div className="bibtex-box">
+              <pre><code id="instructreplay-bibtex">{bibtex}</code></pre>
+              <div className="bibtex-actions">
+                <Button type="button" variant="secondary" size="small" data-copy-bibtex="instructreplay-bibtex">Copy BibTeX</Button>
+              </div>
+            </div>
             <div className="footer-links">
               <LinkButton href={paperUrl} leadingIcon={ArxivIcon}>arXiv:{paperId}</LinkButton>
+              <LinkButton href={hfPaperUrl}>HF Paper</LinkButton>
+              <LinkButton href={github}>GitHub</LinkButton>
               <LinkButton href={`${github}/blob/main/CITATION.cff`}>Citation metadata</LinkButton>
+              <LinkButton href={authorHome}>Author Homepage (xiaofengshi.com)</LinkButton>
+              <LinkButton href={authorResearch}>All Research</LinkButton>
+              <LinkButton href={hfProfile}>Hugging Face</LinkButton>
               <LinkButton href={`${github}/blob/main/LICENSE`}>Apache-2.0 software license</LinkButton>
             </div>
           </div>

@@ -195,7 +195,28 @@ summary { padding: .8rem 1.1rem; font-weight: 660; color: var(--replay-label); c
 footer { padding-block: 1.9rem; background: var(--soft); border-top: 1px solid var(--line); }
 footer h2 { font-weight: 690; }
 footer p { max-width: 83ch; margin-top: .4rem; color: var(--muted); font-size: .89rem; }
-.footer-links { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-top: .65rem; }
+.bibtex-box {
+  margin-top: .85rem;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: var(--surface);
+  overflow: hidden;
+}
+.bibtex-box pre {
+  padding: .85rem 1rem;
+  overflow-x: auto;
+  font-size: .82rem;
+  line-height: 1.5;
+  color: var(--color-text-primary);
+}
+.bibtex-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding: .5rem .85rem;
+  border-top: 1px solid var(--line);
+  background: var(--soft);
+}
+.footer-links { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-top: .85rem; }
 
 @media (max-width: 54rem) {
   .hero-grid, .section-head, .control-grid, .community-card { grid-template-columns: minmax(0, 1fr); }

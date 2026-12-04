@@ -4,6 +4,7 @@
   ".github/pull_request_template.md",
   ".github/workflows/release.yml",
   ".github/workflows/tests.yml",
+  ".gitattributes",
   ".gitignore",
   "CITATION.cff",
   "CONTRIBUTING.md",
